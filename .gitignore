@@ -1,0 +1,30 @@
+# 모델 파일은 Git LFS로 관리 (아래 주석 해제하여 제외 가능)
+# best_model.pth
+# *.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 기타
+*.log
+*.tmp
+

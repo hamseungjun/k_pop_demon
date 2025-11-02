@@ -67,8 +67,25 @@ pip install -r requirements.txt
 ```
 
 ### 3. 학습된 모델 확인
-`best_model.pth` 파일이 프로젝트 루트 디렉토리에 있어야 합니다.
-(이미 학습이 완료된 상태라면 파일이 있을 것입니다)
+`best_model.pth` 파일은 **Git LFS**로 관리되며 리포지토리에 포함되어 있습니다.
+
+**Git LFS로 파일 다운로드**:
+```bash
+git lfs pull
+```
+
+또는 처음 클론할 때:
+```bash
+git clone <repository-url>
+cd k_pop
+git lfs pull
+```
+
+**모델 파일이 없다면**:
+- `train.py`를 실행하여 모델을 직접 학습할 수도 있습니다 (약 30분~1시간 소요)
+  ```bash
+  python train.py
+  ```
 
 ### 4. 캐릭터 이미지 확인
 `characters/` 폴더에 각 캐릭터 이미지 파일이 있어야 합니다:
